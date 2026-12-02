@@ -1,0 +1,2 @@
+# .github
+Card Magic
